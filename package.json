@@ -25,9 +25,11 @@
     "postpack": "ember ts:clean"
   },
   "dependencies": {
+    "@ember/string": "^3.0.0",
+    "@embroider/macros": "^1.0.0",
+    "ember-auto-import": "^2.4.2",
     "ember-cli-babel": "^7.26.11",
-    "tracked-built-ins": "^3.1.0",
-    "@ember/string": "^3.0.0"
+    "tracked-built-ins": "^3.1.0"
   },
   "devDependencies": {
     "@babel/eslint-parser": "^7.19.1",
@@ -39,7 +41,6 @@
     "@glimmer/component": "^1.1.2",
     "@glimmer/tracking": "^1.1.2",
     "broccoli-asset-rev": "^3.0.0",
-    "ember-auto-import": "^2.4.2",
     "ember-cli": "~4.12.1",
     "ember-cli-dependency-checker": "^3.3.1",
     "ember-cli-htmlbars": "^6.1.0",

@@ -1,7 +1,7 @@
 import { getContext, settled } from '@ember/test-helpers';
 import { run } from '@ember/runloop';
 
-export function setBreakpoint(breakpoint) {
+export default function setBreakpoint(breakpoint) {
   const breakpointArray = Array.isArray(breakpoint) ? breakpoint : [breakpoint],
     { owner } = getContext(),
     breakpoints = owner.lookup('breakpoints:main'),

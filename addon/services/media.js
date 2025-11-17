@@ -1,4 +1,4 @@
-import { isTesting } from '@ember/debug';
+import { macroCondition, isTesting } from '@embroider/macros';
 import { run } from '@ember/runloop';
 import Service from '@ember/service';
 import { classify, dasherize } from '@ember/string';
@@ -210,8 +210,13 @@ export default class MediaService extends Service.extend(Evented) {
    */
   match(name, query) {
     // see https://github.com/ember-cli/eslint-plugin-ember/pull/272
-    if ((isTesting() && this._mocked) || !this.enabled) {
+    if (!this.enabled) {
       return;
+    }
+    if (macroCondition(isTesting())) {
+      if (this._mocked) {
+        return;
+      }
     }
 
     const mql = this.mql,
