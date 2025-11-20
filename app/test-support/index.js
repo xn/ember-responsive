@@ -1,1 +1,1 @@
-export { default } from 'ember-responsive/test-support';
+export { setBreakpoint } from 'ember-responsive/test-support';
